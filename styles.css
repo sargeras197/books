@@ -43,8 +43,22 @@ a {
   margin: 0 auto;
 }
 
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: rgba(7, 17, 31, 0.94);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+
 .hero {
   padding: 1rem 0 4rem;
+}
+
+#top,
+main [id] {
+  scroll-margin-top: 7rem;
 }
 
 .nav {
