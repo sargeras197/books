@@ -230,6 +230,18 @@ h1 {
   background: radial-gradient(circle at 25% 25%, rgba(110, 231, 249, 0.32), transparent 38%), linear-gradient(145deg, #10243a, #080d18 72%);
 }
 
+.book-cover-bayky {
+  background: radial-gradient(circle at 75% 25%, rgba(251, 191, 36, 0.4), transparent 38%), linear-gradient(145deg, #254337, #101b20 72%);
+}
+
+.book-cover-marketing {
+  background: radial-gradient(circle at 25% 25%, rgba(139, 92, 246, 0.4), transparent 38%), linear-gradient(145deg, #2b2049, #10101e 72%);
+}
+
+.book-cover-auto {
+  background: radial-gradient(circle at 75% 25%, rgba(110, 231, 249, 0.35), transparent 38%), linear-gradient(145deg, #163448, #080d18 72%);
+}
+
 .book-cover-genre {
   font-size: 0.82rem;
   font-weight: 700;
@@ -366,6 +378,7 @@ h1 {
 .modal-short {
   color: var(--muted);
   margin-bottom: 1rem;
+  white-space: pre-line;
 }
 
 .detail-list {
