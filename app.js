@@ -1,6 +1,9 @@
 const books = [
   {
     title: 'Протидія шахрайству',
+    status: 'issued',
+    releaseYear: 2026,
+    price: null,
     short: 'Практичний посібник із розуміння схем шахрайства, аналізу ризиків і захисту особистості в цифровому середовищі.',
     image: 'images/1.png',
     details: [
@@ -20,6 +23,9 @@ const books = [
   },
   {
     title: 'Сучасні системи захисту інформації',
+    status: 'issued',
+    releaseYear: 2023,
+    price: null,
     short: 'Книга для тих, хто хоче розібратися в сучасних підходах до захисту даних, мереж і інформаційних ресурсів.',
     image: 'images/2.png',
     details: [
@@ -39,6 +45,9 @@ const books = [
   },
   {
     title: 'Створення програмного додатку «Настільний теніс»',
+    status: 'issued',
+    releaseYear: 2022,
+    price: null,
     short: 'Покроковий підхід до розробки інтерактивного додатку з логікою гри, інтерфейсом і роботою з даними.',
     image: 'images/3.png',
     details: [
@@ -58,6 +67,9 @@ const books = [
   },
   {
     title: 'Прикладні програми для вибору оптимального маршруту',
+    status: 'issued',
+    releaseYear: 2022,
+    price: null,
     short: 'Книга про застосування алгоритмів і логічних рішень для планування транспортних перевезень.',
     image: 'images/4.png',
     details: [
@@ -77,6 +89,9 @@ const books = [
   },
   {
     title: 'Лабораторні стенди для досліджень',
+    status: 'issued',
+    releaseYear: 2023,
+    price: null,
     short: 'Практичний посібник із створення дослідницьких стендів на базі Arduino для експериментів і навчання.',
     image: 'images/5.png',
     details: [
@@ -96,6 +111,9 @@ const books = [
   },
   {
     title: 'Системне програмування на Assembler',
+    status: 'issued',
+    releaseYear: 2022,
+    price: null,
     short: 'Занурення в низькорівневі технології, структуру програм і роботу комп’ютера на глибокому рівні.',
     image: 'images/6.png',
     details: [
@@ -115,6 +133,9 @@ const books = [
   },
   {
     title: 'Кіберрозвідка та етичний хакінг',
+    status: 'manuscript',
+    releaseYear: 2025,
+    price: null,
     short: 'Від теорії до практики: розуміння мереж, безпеки, тестування систем і етичних підходів у кіберпросторі.',
     image: 'images/7.png',
     details: [
@@ -134,6 +155,9 @@ const books = [
   },
   {
     title: 'Мікроконтролери та моделювання',
+    status: 'manuscript',
+    releaseYear: 2025,
+    price: null,
     short: 'Книга, що допомагає розвивати навички роботи з мікроконтролерами, схемами та симуляціями.',
     image: 'images/8.png',
     details: [
@@ -153,6 +177,9 @@ const books = [
   },
   {
     title: 'Павутина шахрайства. Гра на довірі',
+    status: 'inProgress',
+    releaseYear: 2028,
+    price: null,
     short: 'Від невинної довіри до холодного розрахунку — історія про те, як шахрайство змінює людину та змушує її стати сильнішою за власних ворогів.',
     image: 'images/9.jpg',
     details: [
@@ -165,6 +192,9 @@ const books = [
   },
   {
     title: 'Traitor',
+    status: 'planned',
+    releaseYear: 2030,
+    price: null,
     short: 'Художня історія про зрадника, у якій детективна інтрига переплітається зі злочинним світом.',
     image: null,
     details: [
@@ -176,6 +206,9 @@ const books = [
   },
   {
     title: 'Інтерактивна онлайн-книга «Кіберісторії»',
+    status: 'issued',
+    releaseYear: 2026,
+    price: 0,
     short: 'Інтерактивна художня книга про кіберзагрози: читач обирає дії героїв, змінює перебіг історій і бачить наслідки рішень.',
     image: 'images/cyberstories.svg',
     details: [
@@ -192,6 +225,9 @@ const books = [
   },
   {
     title: 'Філософія ВР',
+    status: 'planned',
+    releaseYear: 2030,
+    price: null,
     short: 'Головна ідея книги — поставити під сумнів межі людського пізнання та дослідити, чи є наша реальність єдиною можливою формою існування. Це міждисциплінарне дослідження природи реальності, людської свідомості, часу та можливості існування життя у віртуальному середовищі.',
     image: null,
     details: [
@@ -204,6 +240,9 @@ const books = [
   },
   {
     title: 'Байки Херсона',
+    status: 'planned',
+    releaseYear: null,
+    price: null,
     short: '«Байки Херсона» — це збірка живих, дотепних і водночас глибоких історій, у яких тісно переплелися реальні події, міські легенди та художня вигадка. Головними героями тут стають звичайні люди: зі своїми характерами, мріями, дивацтвами та неповторним південним гумором.\n\nНа сторінках книги на читача чекають і кумедні курйози, і неочікувані життєві повороти, з яких важко вийти без усмішки. Проте за легкою формою та іронією ховається чимало мудрості — багато розповідей несуть у собі тонкий, але влучний життєвий урок, що змушує замислитися про людяність, винахідливість і справжню цінність кожного моменту.\n\nЦе книжка-настрій, яку хочеться читати повільно, впізнавати в героях знайомі риси, сміятися вголос і повертатися до окремих оповідей, коли потрібне тепле й чесне слово. Вона відкриває Херсон таким, яким його знають і люблять місцеві — колоритним, непередбачуваним, із відкритим серцем і вмінням не втрачати оптимізм за будь-яких обставин.',
     image: null,
     details: [
@@ -214,6 +253,9 @@ const books = [
   },
   {
     title: 'Цифровий маркетинг',
+    status: 'planned',
+    releaseYear: null,
+    price: null,
     short: 'Сучасний інтернет-маркетинг давно вийшов за межі звичайного інформування про товар. Сьогодні за увагу та гаманець користувача змагаються алгоритми персоналізації, тригери терміновості, фейкові відгуки та продумані «темні патерни» інтерфейсів. Межа між переконливою рекламою і відвертим обманом стала настільки тонкою, що навіть досвідчений користувач легко потрапляє на гачок непотрібних підписок, псевдознижок чи недобросовісних продавців.\n\nЦя книга — практичний навігатор світом сучасних онлайн-продажів. У ній детально розбирається, де саме і за допомогою яких психологічних та технічних інструментів користувачів можуть вводити в оману: від накрученого соціального доказу та маніпуляцій у кошику до прихованих умов у маркетплейсах і соцмережах. Читач дізнається, як працюють механізми прийняття рішень під тиском дефіциту, які ознаки видають нечесну маркетингову кампанію та як перевіряти пропозиції перед оплатою.\n\nВидання буде корисним як покупцям, які хочуть захистити свої гроші та нерви від імпульсивних і нав’язаних покупок, так і підприємцям чи маркетологам, які прагнуть працювати в правовому полі, уникати токсичних практик і будувати довгострокову довіру клієнтів завдяки прозорій комунікації.',
     image: null,
     details: [
@@ -225,6 +267,9 @@ const books = [
   },
   {
     title: 'Самодіагностика сучасного авто',
+    status: 'planned',
+    releaseYear: null,
+    price: null,
     short: 'Путівник цифровими технологіями, датчиками та бортовими системами.',
     image: null,
     details: [
@@ -235,7 +280,85 @@ const books = [
   }
 ];
 
-const cards = document.querySelectorAll('.book-card');
+const statusLabels = {
+  issued: 'ВИДАНО',
+  manuscript: 'ГОТОВО / РУКОПИС',
+  inProgress: 'У РОБОТІ',
+  planned: 'У ПЛАНАХ'
+};
+const catalog = document.getElementById('bookGrid');
+const sortSelect = document.getElementById('bookSort');
+const statusSelect = document.getElementById('bookStatus');
+const cards = Array.from(catalog.querySelectorAll('.book-card'));
+
+function compareBooks(a, b, sortBy) {
+  let comparison = 0;
+
+  if (sortBy === 'name') {
+    comparison = a.book.title.localeCompare(b.book.title, 'uk', { sensitivity: 'base' });
+  } else {
+    const field = sortBy === 'price' ? 'price' : 'releaseYear';
+    const aValue = a.book[field];
+    const bValue = b.book[field];
+
+    if (aValue === null && bValue !== null) return 1;
+    if (aValue !== null && bValue === null) return -1;
+    if (aValue !== null && bValue !== null) {
+      comparison = sortBy === 'price' ? aValue - bValue : bValue - aValue;
+    }
+  }
+
+  return comparison || a.index - b.index;
+}
+
+function renderCatalog() {
+  const entries = cards.map((card, index) => ({
+    card,
+    book: books[Number(card.dataset.book)],
+    index
+  }))
+    .filter(({ book }) => statusSelect.value === 'all' || book.status === statusSelect.value)
+    .sort((a, b) => compareBooks(a, b, sortSelect.value));
+
+  catalog.replaceChildren();
+
+  entries.forEach(({ card, book }) => {
+    const content = card.querySelector('.book-content');
+    let metadata = content.querySelector('.book-card-meta');
+
+    if (!metadata) {
+      metadata = document.createElement('div');
+      metadata.className = 'book-card-meta';
+      const release = document.createElement('span');
+      const price = document.createElement('span');
+      const status = document.createElement('span');
+      const yearDetail = book.details.find(([label]) => label === 'Рік видання');
+      release.textContent = `Дата виходу: ${yearDetail ? yearDetail[1] : 'Не вказано'}`;
+      price.textContent = `Вартість: ${book.price === null
+        ? 'Не вказано'
+        : book.price === 0
+          ? 'Безкоштовно'
+          : `${book.price.toLocaleString('uk-UA')} грн`}`;
+      status.textContent = `Статус: ${statusLabels[book.status]}`;
+      metadata.append(release, price, status);
+      content.appendChild(metadata);
+    }
+
+    catalog.appendChild(card);
+  });
+
+  if (!entries.length) {
+    const emptyMessage = document.createElement('p');
+    emptyMessage.className = 'catalog-empty';
+    emptyMessage.textContent = 'У цій категорії поки немає книг.';
+    catalog.appendChild(emptyMessage);
+  }
+}
+
+sortSelect.addEventListener('change', renderCatalog);
+statusSelect.addEventListener('change', renderCatalog);
+renderCatalog();
+
 const modal = document.getElementById('bookModal');
 const closeBtn = document.getElementById('closeModal');
 const modalMedia = document.querySelector('.modal-media');

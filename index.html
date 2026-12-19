@@ -65,7 +65,24 @@
           <h2>Видання, які допомагають розуміти складні технології легко й практично</h2>
         </div>
 
-        <div class="book-grid">
+        <div class="catalog-controls">
+          <label for="bookStatus">Статус</label>
+          <select id="bookStatus">
+            <option value="all">Усі статуси</option>
+            <option value="issued">ВИДАНО</option>
+            <option value="manuscript">ГОТОВО / РУКОПИС</option>
+            <option value="inProgress">У РОБОТІ</option>
+            <option value="planned">У ПЛАНАХ</option>
+          </select>
+          <label for="bookSort">Сортувати за</label>
+          <select id="bookSort">
+            <option value="date">Датою виходу (від нових до старих)</option>
+            <option value="name">Ім’ям (А—Я)</option>
+            <option value="price">Вартістю (за зростанням)</option>
+          </select>
+        </div>
+
+        <div class="book-grid" id="bookGrid">
           <article class="book-card" data-book="0">
             <img src="images/1.png" alt="Книга про протидію шахрайству" />
             <div class="book-content">
